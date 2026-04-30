@@ -1,4 +1,3 @@
-## Hi there 👋
 
 <!--
 **Tanmay-Singh3004/Tanmay-Singh3004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +13,4 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+<img width="2000" height="400" alt="249148961-818fff92-e6bd-4c64-b065-d9cd30464942" src="https://github.com/user-attachments/assets/516cd428-d9e3-4d3a-b93e-39924514798c" />
